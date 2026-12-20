@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.naveqltd.co.uk/sitemap.xml
+Sitemap: https://naveqltd.co.uk/sitemap.xml
